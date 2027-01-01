@@ -4,7 +4,7 @@ Proyecto final del ciclo de Desarrollo de Aplicaciones Web (DAW) en Digitech Má
 
 [Web pública de Villalobos Logística](https://app.villaloboslogistica.com/)
 
-El panel privado requiere autorización. Esta documentación explica el código; no publica capturas del panel, cuentas de demostración ni datos de operaciones reales.
+El panel privado requiere autorización. Esta documentación explica el código e incluye únicamente una captura de la web pública. No publica capturas del panel, cuentas de demostración ni datos de operaciones reales.
 
 ## Qué resuelve
 
@@ -55,6 +55,8 @@ Consulta [DEPLOY.md](DEPLOY.md) para entender la configuración de despliegue. C
 
 ## Capturas
 
-No se incluyen capturas del panel ni fotografías de clientes. El repositorio no contiene capturas verificadas que se puedan publicar sin riesgo de mostrar datos reales. La portada pública está enlazada arriba; para enseñar el panel será necesario preparar una demostración con datos ficticios y aprobación de la empresa.
+![Captura recortada de la portada pública de Villalobos Logística](docs/portada-publica.png)
+
+Captura real de la sección principal de la web pública, tomada sin inicio de sesión y recortada para excluir contactos, reseñas y datos personales. No se incluyen capturas del panel ni de operaciones. Para mostrar el panel será necesario preparar una demostración con datos ficticios y aprobación de la empresa. La publicación del portfolio queda sujeta a confirmación de la empresa.
 
 **Autor:** Antonio Capel. **Curso:** 2025/2026, DAW, Digitech Málaga.
