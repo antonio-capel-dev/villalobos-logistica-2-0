@@ -4,7 +4,7 @@ Proyecto final del ciclo de Desarrollo de Aplicaciones Web (DAW) en Digitech Má
 
 [Web pública de Villalobos Logística](https://app.villaloboslogistica.com/)
 
-El panel privado requiere autorización. Esta documentación explica el código e incluye únicamente una captura de la web pública. No publica capturas del panel, cuentas de demostración ni datos de operaciones reales.
+El panel privado requiere autenticación. Esta documentación explica el código e incluye una captura de la web pública sin datos de operaciones reales.
 
 ## Qué resuelve
 
@@ -51,12 +51,12 @@ Estos controles describen el código revisado; no son una certificación ni una 
 4. Instala dependencias Python: `python -m pip install -r modules/python/requirements.txt`.
 5. Abre `public/index.html` servido por Apache. Para probar el panel, usa exclusivamente cuentas y datos ficticios creados para el entorno local.
 
-Consulta [DEPLOY.md](DEPLOY.md) para entender la configuración de despliegue. Cualquier despliegue o publicación de datos de la empresa requiere autorización.
+Consulta [DEPLOY.md](DEPLOY.md) para entender la configuración de despliegue.
 
 ## Capturas
 
-![Captura recortada de la portada pública de Villalobos Logística](docs/portada-publica.png)
+![Cabecera y portada pública completa de Villalobos Logística](docs/portada-publica.png)
 
-Captura real de la sección principal de la web pública, tomada sin inicio de sesión y recortada para excluir contactos, reseñas y datos personales. No se incluyen capturas del panel ni de operaciones. Para mostrar el panel será necesario preparar una demostración con datos ficticios y aprobación de la empresa. La publicación del portfolio queda sujeta a confirmación de la empresa.
+Captura real de la navegación y la sección principal de la web pública, sin inicio de sesión. Se ha excluido la barra de contactos y anonimizado la matrícula visible. No contiene datos de operaciones ni capturas del panel privado.
 
 **Autor:** Antonio Capel. **Curso:** 2025/2026, DAW, Digitech Málaga.
